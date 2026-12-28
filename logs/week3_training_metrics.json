@@ -1,0 +1,76 @@
+{
+  "episodes": 2000,
+  "seed": 42,
+  "rolling_metrics": [
+    {
+      "episode": 250,
+      "win_rate": 0.064,
+      "catch_rate": 0.936,
+      "avg_reward": -2.2776000000000014,
+      "epsilon": 0.285607880564032
+    },
+    {
+      "episode": 500,
+      "win_rate": 0.376,
+      "catch_rate": 0.62,
+      "avg_reward": 28.442399999999996,
+      "epsilon": 0.08157186144027828
+    },
+    {
+      "episode": 750,
+      "win_rate": 0.728,
+      "catch_rate": 0.268,
+      "avg_reward": 50.5804,
+      "epsilon": 0.023297566459620722
+    },
+    {
+      "episode": 1000,
+      "win_rate": 0.868,
+      "catch_rate": 0.132,
+      "avg_reward": 56.16799999999999,
+      "epsilon": 0.02
+    },
+    {
+      "episode": 1250,
+      "win_rate": 0.908,
+      "catch_rate": 0.084,
+      "avg_reward": 56.22159999999999,
+      "epsilon": 0.02
+    },
+    {
+      "episode": 1500,
+      "win_rate": 0.948,
+      "catch_rate": 0.052,
+      "avg_reward": 59.984799999999986,
+      "epsilon": 0.02
+    },
+    {
+      "episode": 1750,
+      "win_rate": 0.9,
+      "catch_rate": 0.1,
+      "avg_reward": 56.96399999999999,
+      "epsilon": 0.02
+    },
+    {
+      "episode": 2000,
+      "win_rate": 0.88,
+      "catch_rate": 0.116,
+      "avg_reward": 57.4612,
+      "epsilon": 0.02
+    }
+  ],
+  "evaluation": {
+    "random_baseline": {
+      "win_rate": 0.0,
+      "catch_rate": 1.0,
+      "avg_reward": -12.918499999999995,
+      "avg_episode_length": 4.61
+    },
+    "trained_q_learning": {
+      "win_rate": 0.995,
+      "catch_rate": 0.0,
+      "avg_reward": 64.04949999999998,
+      "avg_episode_length": 25.705
+    }
+  }
+}
