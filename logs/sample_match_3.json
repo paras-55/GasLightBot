@@ -1,0 +1,2820 @@
+{
+  "seed": 2,
+  "tick_count": 100,
+  "initial_agents": [
+    {
+      "agent_id": "Agent-1",
+      "role": "Impostor",
+      "room": "Cafeteria",
+      "task_room": null,
+      "alive": true,
+      "kill_cooldown": 0
+    },
+    {
+      "agent_id": "Agent-2",
+      "role": "Crewmate",
+      "room": "Cafeteria",
+      "task_room": "Reactor",
+      "alive": true,
+      "kill_cooldown": 0
+    },
+    {
+      "agent_id": "Agent-3",
+      "role": "Crewmate",
+      "room": "Lab",
+      "task_room": "Reactor",
+      "alive": true,
+      "kill_cooldown": 0
+    },
+    {
+      "agent_id": "Agent-4",
+      "role": "Crewmate",
+      "room": "Admin",
+      "task_room": "Lab",
+      "alive": true,
+      "kill_cooldown": 0
+    },
+    {
+      "agent_id": "Agent-5",
+      "role": "Crewmate",
+      "room": "MedBay",
+      "task_room": "Cafeteria",
+      "alive": true,
+      "kill_cooldown": 0
+    }
+  ],
+  "final_agents": [
+    {
+      "agent_id": "Agent-1",
+      "role": "Impostor",
+      "room": "Admin",
+      "task_room": null,
+      "alive": true,
+      "kill_cooldown": 0
+    },
+    {
+      "agent_id": "Agent-2",
+      "role": "Crewmate",
+      "room": "Admin",
+      "task_room": "Reactor",
+      "alive": false,
+      "kill_cooldown": 0
+    },
+    {
+      "agent_id": "Agent-3",
+      "role": "Crewmate",
+      "room": "MedBay",
+      "task_room": "Reactor",
+      "alive": false,
+      "kill_cooldown": 0
+    },
+    {
+      "agent_id": "Agent-4",
+      "role": "Crewmate",
+      "room": "Admin",
+      "task_room": "MedBay",
+      "alive": false,
+      "kill_cooldown": 0
+    },
+    {
+      "agent_id": "Agent-5",
+      "role": "Crewmate",
+      "room": "Cafeteria",
+      "task_room": "Admin",
+      "alive": false,
+      "kill_cooldown": 0
+    }
+  ],
+  "ticks": [
+    {
+      "tick": 1,
+      "sightings": [
+        {
+          "tick": 1,
+          "observer_id": "Agent-1",
+          "seen_agent_id": "Agent-2",
+          "room": "Admin"
+        },
+        {
+          "tick": 1,
+          "observer_id": "Agent-2",
+          "seen_agent_id": "Agent-1",
+          "room": "Admin"
+        }
+      ],
+      "events": [
+        {
+          "tick": 1,
+          "event_type": "move",
+          "agent_id": "Agent-2",
+          "room": "Admin",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 1,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 1,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 1,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 1,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Cafeteria",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 1,
+          "event_type": "move",
+          "agent_id": "Agent-5",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 1,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 1,
+          "event_type": "elimination",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": null,
+          "target_agent_id": "Agent-2",
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "sightings": [
+        {
+          "tick": 2,
+          "observer_id": "Agent-3",
+          "seen_agent_id": "Agent-4",
+          "room": "Lab"
+        },
+        {
+          "tick": 2,
+          "observer_id": "Agent-4",
+          "seen_agent_id": "Agent-3",
+          "room": "Lab"
+        }
+      ],
+      "events": [
+        {
+          "tick": 2,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 2,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 2,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 2,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 2,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 2,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 2,
+          "event_type": "move",
+          "agent_id": "Agent-5",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 2,
+          "event_type": "task_completed",
+          "agent_id": "Agent-5",
+          "room": "Cafeteria",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Cafeteria"
+        },
+        {
+          "tick": 2,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-5",
+          "room": "Cafeteria",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 2,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 3,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "MedBay",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 3,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 3,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Cafeteria"
+        },
+        {
+          "tick": 3,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 3,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 3,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Cafeteria"
+        },
+        {
+          "tick": 3,
+          "event_type": "move",
+          "agent_id": "Agent-5",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 3,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 4,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 4,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 4,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 4,
+          "event_type": "move",
+          "agent_id": "Agent-5",
+          "room": "MedBay",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 4,
+          "event_type": "task_completed",
+          "agent_id": "Agent-5",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 4,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-5",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 4,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 5,
+      "sightings": [
+        {
+          "tick": 5,
+          "observer_id": "Agent-3",
+          "seen_agent_id": "Agent-4",
+          "room": "Cafeteria"
+        },
+        {
+          "tick": 5,
+          "observer_id": "Agent-4",
+          "seen_agent_id": "Agent-3",
+          "room": "Cafeteria"
+        }
+      ],
+      "events": [
+        {
+          "tick": 5,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 5,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "Cafeteria",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Cafeteria"
+        },
+        {
+          "tick": 5,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "Cafeteria",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 5,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Cafeteria",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 5,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Cafeteria",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Cafeteria"
+        },
+        {
+          "tick": 5,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Cafeteria",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 5,
+          "event_type": "move",
+          "agent_id": "Agent-5",
+          "room": "Reactor",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 5,
+          "event_type": "task_completed",
+          "agent_id": "Agent-5",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 5,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-5",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 5,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 6,
+      "sightings": [
+        {
+          "tick": 6,
+          "observer_id": "Agent-1",
+          "seen_agent_id": "Agent-3",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-1",
+          "seen_agent_id": "Agent-4",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-1",
+          "seen_agent_id": "Agent-5",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-3",
+          "seen_agent_id": "Agent-1",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-3",
+          "seen_agent_id": "Agent-4",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-3",
+          "seen_agent_id": "Agent-5",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-4",
+          "seen_agent_id": "Agent-1",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-4",
+          "seen_agent_id": "Agent-3",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-4",
+          "seen_agent_id": "Agent-5",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-5",
+          "seen_agent_id": "Agent-1",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-5",
+          "seen_agent_id": "Agent-3",
+          "room": "Lab"
+        },
+        {
+          "tick": 6,
+          "observer_id": "Agent-5",
+          "seen_agent_id": "Agent-4",
+          "room": "Lab"
+        }
+      ],
+      "events": [
+        {
+          "tick": 6,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 6,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 6,
+          "event_type": "move",
+          "agent_id": "Agent-5",
+          "room": "Lab",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 6,
+          "event_type": "task_completed",
+          "agent_id": "Agent-5",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 6,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-5",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Admin"
+        },
+        {
+          "tick": 6,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 7,
+      "sightings": [
+        {
+          "tick": 7,
+          "observer_id": "Agent-1",
+          "seen_agent_id": "Agent-5",
+          "room": "Cafeteria"
+        },
+        {
+          "tick": 7,
+          "observer_id": "Agent-5",
+          "seen_agent_id": "Agent-1",
+          "room": "Cafeteria"
+        },
+        {
+          "tick": 7,
+          "observer_id": "Agent-3",
+          "seen_agent_id": "Agent-4",
+          "room": "MedBay"
+        },
+        {
+          "tick": 7,
+          "observer_id": "Agent-4",
+          "seen_agent_id": "Agent-3",
+          "room": "MedBay"
+        }
+      ],
+      "events": [
+        {
+          "tick": 7,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "MedBay",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 7,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 7,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 7,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 7,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 7,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Cafeteria"
+        },
+        {
+          "tick": 7,
+          "event_type": "move",
+          "agent_id": "Agent-5",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 7,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 7,
+          "event_type": "elimination",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": null,
+          "target_agent_id": "Agent-5",
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 8,
+      "sightings": [
+        {
+          "tick": 8,
+          "observer_id": "Agent-1",
+          "seen_agent_id": "Agent-3",
+          "room": "Lab"
+        },
+        {
+          "tick": 8,
+          "observer_id": "Agent-1",
+          "seen_agent_id": "Agent-4",
+          "room": "Lab"
+        },
+        {
+          "tick": 8,
+          "observer_id": "Agent-3",
+          "seen_agent_id": "Agent-1",
+          "room": "Lab"
+        },
+        {
+          "tick": 8,
+          "observer_id": "Agent-3",
+          "seen_agent_id": "Agent-4",
+          "room": "Lab"
+        },
+        {
+          "tick": 8,
+          "observer_id": "Agent-4",
+          "seen_agent_id": "Agent-1",
+          "room": "Lab"
+        },
+        {
+          "tick": 8,
+          "observer_id": "Agent-4",
+          "seen_agent_id": "Agent-3",
+          "room": "Lab"
+        }
+      ],
+      "events": [
+        {
+          "tick": 8,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 8,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 8,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 8,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 8,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 9,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 9,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 9,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 9,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 9,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 9,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Cafeteria",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Cafeteria"
+        },
+        {
+          "tick": 9,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Cafeteria",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 9,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 10,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 10,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 10,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 10,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Admin"
+        },
+        {
+          "tick": 10,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 10,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 11,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 11,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 11,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 11,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 11,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 11,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 12,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 12,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Admin",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 12,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "Admin",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Admin"
+        },
+        {
+          "tick": 12,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "Admin",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 12,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 12,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 12,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Admin"
+        },
+        {
+          "tick": 12,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 13,
+      "sightings": [
+        {
+          "tick": 13,
+          "observer_id": "Agent-3",
+          "seen_agent_id": "Agent-4",
+          "room": "Reactor"
+        },
+        {
+          "tick": 13,
+          "observer_id": "Agent-4",
+          "seen_agent_id": "Agent-3",
+          "room": "Reactor"
+        }
+      ],
+      "events": [
+        {
+          "tick": 13,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 13,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 13,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 13,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 13,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 14,
+      "sightings": [
+        {
+          "tick": 14,
+          "observer_id": "Agent-1",
+          "seen_agent_id": "Agent-3",
+          "room": "MedBay"
+        },
+        {
+          "tick": 14,
+          "observer_id": "Agent-3",
+          "seen_agent_id": "Agent-1",
+          "room": "MedBay"
+        }
+      ],
+      "events": [
+        {
+          "tick": 14,
+          "event_type": "move",
+          "agent_id": "Agent-3",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 14,
+          "event_type": "task_completed",
+          "agent_id": "Agent-3",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 14,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-3",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 14,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 14,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Admin"
+        },
+        {
+          "tick": 14,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 14,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 14,
+          "event_type": "elimination",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": "Agent-3",
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 15,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 15,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 15,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 16,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 16,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 16,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 16,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 16,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 17,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 17,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 17,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 17,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 17,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 18,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 18,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 18,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 18,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Admin"
+        },
+        {
+          "tick": 18,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 19,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 19,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 19,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 20,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 20,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 20,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Admin"
+        },
+        {
+          "tick": 20,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 20,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 21,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 21,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 21,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Reactor"
+        },
+        {
+          "tick": 21,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Reactor",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 21,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 22,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 22,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 22,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 22,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "MedBay",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 22,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 23,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 23,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 23,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Lab"
+        },
+        {
+          "tick": 23,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Lab",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Admin"
+        },
+        {
+          "tick": 23,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 24,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 24,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 24,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 25,
+      "sightings": [
+        {
+          "tick": 25,
+          "observer_id": "Agent-1",
+          "seen_agent_id": "Agent-4",
+          "room": "Admin"
+        },
+        {
+          "tick": 25,
+          "observer_id": "Agent-4",
+          "seen_agent_id": "Agent-1",
+          "room": "Admin"
+        }
+      ],
+      "events": [
+        {
+          "tick": 25,
+          "event_type": "move",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 25,
+          "event_type": "task_completed",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "Admin"
+        },
+        {
+          "tick": 25,
+          "event_type": "task_assigned",
+          "agent_id": "Agent-4",
+          "room": "Admin",
+          "from_room": null,
+          "target_agent_id": null,
+          "task_room": "MedBay"
+        },
+        {
+          "tick": 25,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        },
+        {
+          "tick": 25,
+          "event_type": "elimination",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": null,
+          "target_agent_id": "Agent-4",
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 26,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 26,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 27,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 27,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 28,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 28,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 29,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 29,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 30,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 30,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 31,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 31,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 32,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 32,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 33,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 33,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 34,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 34,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 35,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 35,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 36,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 36,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 37,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 37,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 38,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 38,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 39,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 39,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 40,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 40,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 41,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 41,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 42,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 42,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 43,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 43,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 44,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 44,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 45,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 45,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 46,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 46,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 47,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 47,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 48,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 48,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 49,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 49,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 50,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 50,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 51,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 51,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 52,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 52,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 53,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 53,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 54,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 54,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 55,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 55,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 56,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 56,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 57,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 57,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 58,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 58,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 59,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 59,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 60,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 61,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 61,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 62,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 62,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 63,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 63,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 64,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 64,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 65,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 65,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 66,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 66,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 67,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 67,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 68,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 68,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 69,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 69,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 70,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 70,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 71,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 71,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 72,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 72,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 73,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 73,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 74,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 74,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 75,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 75,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 76,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 76,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 77,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 77,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 78,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 78,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 79,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 79,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 80,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 80,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 81,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 81,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 82,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 82,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 83,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 83,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 84,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 84,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 85,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 85,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 86,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 86,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 87,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 87,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 88,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 88,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 89,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 89,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 90,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 90,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 91,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 91,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 92,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 92,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 93,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 93,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 94,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 94,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Admin",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 95,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 95,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "MedBay",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 96,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 96,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "MedBay",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 97,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 97,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Reactor",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 98,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 98,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Lab",
+          "from_room": "Reactor",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 99,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 99,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Cafeteria",
+          "from_room": "Lab",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    },
+    {
+      "tick": 100,
+      "sightings": [],
+      "events": [
+        {
+          "tick": 100,
+          "event_type": "move",
+          "agent_id": "Agent-1",
+          "room": "Admin",
+          "from_room": "Cafeteria",
+          "target_agent_id": null,
+          "task_room": null
+        }
+      ]
+    }
+  ]
+}
