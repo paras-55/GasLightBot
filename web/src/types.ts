@@ -94,5 +94,9 @@ export interface Week4Results {
   patched_defense: {
     baseline_fol_only: DefenseMetrics
     patched_fol_behavioral_rules: DefenseMetrics
+    trained_episode_count: number
+    safe_control_episode_count: number
+    alibi_ratio_threshold: number
+    unseen_elimination_threshold: number
   }
 }
