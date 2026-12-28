@@ -1,0 +1,68 @@
+:root {
+  font-family: Inter, 'Segoe UI', Arial, sans-serif;
+  color: #e9f0f6;
+  background: #08111d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 14px;
+
+  --bg: #08111d;
+  --panel: #0d1927;
+  --panel-raised: #101f30;
+  --border: #1d3043;
+  --border-soft: #17283a;
+  --text: #e9f0f6;
+  --muted: #7f94a9;
+  --dim: #536a7f;
+  --cyan: #57d8c3;
+  --blue: #67a8ff;
+  --red: #fa7185;
+  --green: #56d6a0;
+  --amber: #f2b766;
+  --violet: #b89bff;
+  --mono: 'Cascadia Code', Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 78% -20%, rgba(39, 103, 133, 0.14), transparent 48%),
+    var(--bg);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #06111a;
+  background: var(--cyan);
+}
